@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · Yema</title>
+  <style>
+    :root { --bg: #fffbf9; --fg: #231917; --muted: #5c4a46; --line: #ead9d5; --accent: #9c4434; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #1a1110; --fg: #f1dfdb; --muted: #c8b2ad; --line: #3d2c29; --accent: #ffb4a8; }
+    }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+    h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 4px; }
+    h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+    p, li { color: var(--fg); }
+    .meta { color: var(--muted); margin: 0 0 24px; }
+    a { color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+    .table { overflow-x: auto; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidad de Yema</h1>
+  <p class="meta">Desarrollador: Hectibus · Vigente desde el 27 de noviembre de 2026</p>
+
+  <p>Yema es una app para aprender y usar Morse y Braille con vibración, luz y sonido. Funciona
+  por completo en tu teléfono: no tiene cuentas, no tiene servidores y no envía datos a nadie.</p>
+
+  <h2>Datos que recopilamos</h2>
+  <p><strong>Ninguno.</strong> Yema no recopila, no transmite y no comparte datos personales ni
+  datos del dispositivo. La app ni siquiera tiene permiso de acceso a internet, así que no puede
+  enviar información fuera del teléfono. No incluye publicidad, analítica ni rastreadores.</p>
+
+  <h2>Micrófono, cámara y sensores</h2>
+  <ul>
+    <li><strong>Micrófono</strong> (solo en Captar › Escuchar, y solo si lo permites): el audio se
+    analiza en fragmentos de 12 ms en memoria para reconocer pitidos en Morse y se descarta al
+    momento. Nunca se graba ni se guarda.</li>
+    <li><strong>Cámara</strong> (solo en Captar › Ver luz, y solo si lo permites): de cada imagen
+    se mide el brillo de la parte más luminosa del cuadro central y la imagen se descarta al
+    momento. Nunca se guardan fotos ni videos.</li>
+    <li><strong>Acelerómetro</strong>: se usa para calibrar la vibración y para reconocer golpes en
+    la mesa. Las lecturas se procesan en memoria y no se guardan.</li>
+  </ul>
+  <p>Estos sensores solo funcionan mientras la pantalla correspondiente está abierta, y se apagan
+  al cambiar de pantalla o al salir de la app.</p>
+
+  <h2>Qué se guarda en tu teléfono</h2>
+  <p>Yema guarda en el almacenamiento privado de la app tus ajustes (canales, velocidades,
+  tema, calibración del motor) y tu progreso del curso. Estos datos no salen del teléfono y no se
+  copian a la nube. Los mensajes que escribes y el texto captado no se guardan. Puedes borrarlo
+  todo en Ajustes de Android › Aplicaciones › Yema › Almacenamiento › Borrar datos, o
+  desinstalando la app.</p>
+
+  <h2>Dictado por voz</h2>
+  <p>El botón «Dictar con la voz» abre el servicio de reconocimiento de voz de tu teléfono (por
+  ejemplo, el de Google). Ese servicio lo procesa su proveedor según su propia política de
+  privacidad; Yema solo recibe el texto resultante para escribirlo en el mensaje. Si no usas ese
+  botón, nunca se invoca.</p>
+
+  <h2>Permisos</h2>
+  <div class="table">
+  <table>
+    <tr><th>Permiso</th><th>Para qué</th></tr>
+    <tr><td>Vibración</td><td>Transmitir Morse y Braille por vibración.</td></tr>
+    <tr><td>Sensores de alta frecuencia</td><td>Medir la vibración al calibrar y reconocer golpes.</td></tr>
+    <tr><td>Micrófono</td><td>Escuchar pitidos en Morse (opcional, se pide al usarlo).</td></tr>
+    <tr><td>Cámara</td><td>Ver destellos de luz en Morse (opcional, se pide al usarlo).</td></tr>
+  </table>
+  </div>
+
+  <h2>Niños</h2>
+  <p>Yema no recopila datos de nadie, incluidos niños.</p>
+
+  <h2>Cambios</h2>
+  <p>Si esta política cambia, publicaremos la nueva versión en esta misma página con su fecha.</p>
+
+  <h2>Contacto</h2>
+  <p>Para cualquier pregunta sobre privacidad, escribe a
+  <a href="mailto:hectoraltamiranosantiago@gmail.com">hectoraltamiranosantiago@gmail.com</a>.</p>
+</main>
+</body>
+</html>
